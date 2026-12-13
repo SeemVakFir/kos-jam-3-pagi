@@ -10,7 +10,7 @@ export const LEVELS = [
   { night: 2, name: 'Malam 2 — Ibu Kos Curiga', seed: 302, ibuSpeed: 2.45, loops: 10, cats: 3, sandals: 3 },
   { night: 3, name: 'Malam 3 — Rendang Terakhir', seed: 303, ibuSpeed: 2.9, loops: 7, cats: 4, sandals: 2 },
 ];
-export const PALETTE = {
+export const PALETTE = { // kos night colours: bright corridors, teal WC, pink ibu kos
   night: '#101a33', corridor: '#cfe3f5', corridorAlt: '#bcd6ee', tileLine: '#9dbfdd',
   roomWall: '#8a5a34', roomWallDark: '#6e4525', roof: '#a9713f', door: '#4a2e18',
   wcGlow: '#00e5c7', wcDeep: '#00796b', playerPajama: '#ffd21f', skin: '#f2b183',
